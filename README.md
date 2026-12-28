@@ -8,8 +8,11 @@ Open `index.html` locally, or publish the repository through GitHub Pages from t
 
 ## Structure included
 
-- Founder & Chief Executive Officer, with Executive Director as an additional designation held by the same person
+- Founder displayed as a distinct designation
+- Chief Executive Officer & Executive Director displayed together as one combined executive office, held by the Founder
 - Four direct executive reports: COO, CIO, CPO and Chief Advisor
+- Central Institutional Communications & Design Department under the COO, with social media/communications and graphic/visual design functions
+- Clear separation between central institutional promotion and Portfolio 04's youth-led media and publications
 - Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
 - Portfolio mandates, subdivisions and unassigned Division Lead positions
 - Portfolio personnel hierarchy and cross-division staffing principles
