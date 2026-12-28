@@ -1,20 +1,25 @@
-# STRATOS — Organisation Framework
+# STRATOS — Institutional Structure
 
-Interactive, online-first organisational chart for the Stratos Council for Youth and Global Affairs (SCYGA).
+Interactive organisational structure for the Stratos Council for Youth and Global Affairs (SCYGA).
 
 ## Preview
-Open `index.html` locally, or enable GitHub Pages from **Settings → Pages** and deploy from the `main` branch / root folder.
 
-## What's included
-- Governance and executive leadership
-- Six programme/functional departments plus the Executive Secretariat
-- Expandable department structures, role ladders and focus areas
-- Search across departments and responsibilities
-- Reporting and authority principles
-- Separate temporary MUN conference structure
+Open `index.html` locally, or publish the repository through GitHub Pages from the `main` branch and root folder.
+
+## Structure included
+
+- Founder & Chief Executive Officer, with Executive Director as an additional designation held by the same person
+- Four direct executive reports: COO, CIO, CPO and Chief Advisor
+- Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
+- Portfolio mandates, subdivisions and unassigned Division Lead positions
+- Portfolio personnel hierarchy and cross-division staffing principles
+- Separate systems for organisational personnel and Members & Contributors
+- Cross-institutional Mentorship & Expert Network
+- Temporary event and project command structures
+- Reporting, authority and operational principles
 
 ## Important
-This is a proposed working structure, not a list of appointed officeholders. Keep the launch team lean: not every listed role needs to be filled immediately. Department leads should only be appointed when there is real work and a person to own it.
 
-## Edit
-The complete first version is in `index.html` (HTML, CSS and JavaScript in one file for easy editing).
+This is an institutional role framework, not an appointment register. No personnel names are invented. Unassigned roles remain vacant until formally appointed. Portfolio 07 is reserved for future activation and is not an active or staffed portfolio.
+
+The website is a single-file implementation in `index.html` (HTML, CSS and JavaScript) to keep deployment and maintenance straightforward.
