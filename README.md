@@ -16,7 +16,11 @@ Open `index.html` locally, or publish the repository through GitHub Pages from t
 - HR maintained separately from the COO as an independent central department
 - Clear separation between central institutional promotion and Portfolio 04's youth-led media and publications
 - Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
-- Portfolio mandates, subdivisions and unassigned Division Lead positions
+- Portfolio mandates, revised subdivisions and unassigned Division Lead positions
+- Moot Courts and Mock Parliaments added under Diplomacy, Debate & International Affairs
+- Three Portfolio 05 subdivisions marked for later activation: Youth Advocacy, Civic Participation & Education, and Public Dialogue & Consultations
+- Expanded Social Impact Initiatives covering voluntary anonymous surveys, social awareness, aggregate data and privacy/safeguarding standards
+- Portfolio 06 Innovation Challenges renamed Shark Tank Simulations
 - Simplified portfolio hierarchy: Portfolio Director → Division Leads → General Coordinators → Interns
 - Cross-division staffing principles without Deputy Director positions
 - Separate systems for organisational personnel and Members & Contributors
