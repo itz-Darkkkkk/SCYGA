@@ -16,17 +16,19 @@ Open `index.html` locally, or publish the repository through GitHub Pages from t
 - HR maintained separately from the COO as an independent central department
 - Clear separation between central institutional promotion and Portfolio 04's youth-led media and publications
 - Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
-- Portfolio mandates, revised subdivisions and unassigned Division Lead positions
+- Clear portfolio mandates and practical, action-oriented descriptions for each division
+- Unassigned Division Lead positions shown without implying that vacant roles are filled
 - Moot Courts and Mock Parliaments added under Diplomacy, Debate & International Affairs
-- Three Portfolio 05 subdivisions marked for later activation: Youth Advocacy, Civic Participation & Education, and Public Dialogue & Consultations
+- Portfolio 05 currently operates through Social Impact Initiatives; Youth Advocacy, Civic Participation & Education, and Public Dialogue & Consultations remain reserved for later activation
 - Expanded Social Impact Initiatives covering voluntary anonymous surveys, social awareness, aggregate data and privacy/safeguarding standards
-- Portfolio 06 Innovation Challenges renamed Shark Tank Simulations
-- Simplified portfolio hierarchy: Portfolio Director → Division Leads → General Coordinators → Interns
+- Portfolio 06 includes Shark Tank Simulations as an educational venture-pitch programme
+- Simplified portfolio hierarchy: Portfolio Director → Division Leads → General Coordinators → Interns, documented once rather than repeated in every portfolio
 - Cross-division staffing principles without Deputy Director positions
 - Separate systems for organisational personnel and Members & Contributors
 - Cross-institutional Mentorship & Expert Network
 - Temporary event and project command structures
-- Reporting, authority and operational principles
+- Clear reporting, authority and operational principles
+- Cleaner portfolio pages with redundant staffing labels and outdated subdivisions removed
 
 ## Important
 
