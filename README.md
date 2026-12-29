@@ -17,7 +17,8 @@ Open `index.html` locally, or publish the repository through GitHub Pages from t
 - Clear separation between central institutional promotion and Portfolio 04's youth-led media and publications
 - Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
 - Portfolio mandates, subdivisions and unassigned Division Lead positions
-- Portfolio personnel hierarchy and cross-division staffing principles
+- Simplified portfolio hierarchy: Portfolio Director → Division Leads → General Coordinators → Interns
+- Cross-division staffing principles without Deputy Director positions
 - Separate systems for organisational personnel and Members & Contributors
 - Cross-institutional Mentorship & Expert Network
 - Temporary event and project command structures
