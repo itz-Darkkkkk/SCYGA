@@ -10,8 +10,10 @@ Open `index.html` locally, or publish the repository through GitHub Pages from t
 
 - Founder displayed as a distinct designation
 - Chief Executive Officer & Executive Director displayed together as one combined executive office, held by the Founder
-- Four direct executive reports: COO, CIO, CPO and Chief Advisor
+- Four executive offices: COO, CIO, CPO and Chief Advisor, reporting directly to the Chief Executive Officer & Executive Director
+- Independent Human Resources Department, with its Director reporting directly to the Chief Executive Officer & Executive Director
 - Central Institutional Communications & Design Department under the COO, with social media/communications and graphic/visual design functions
+- HR maintained separately from the COO as an independent central department
 - Clear separation between central institutional promotion and Portfolio 04's youth-led media and publications
 - Eight institutional portfolios, with Portfolio 07 clearly marked reserved and inactive
 - Portfolio mandates, subdivisions and unassigned Division Lead positions
